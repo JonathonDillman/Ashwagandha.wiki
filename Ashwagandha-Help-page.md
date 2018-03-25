@@ -1,4 +1,4 @@
-# The Ashwagandha Help Page for 9b9t.com
+# The Ashwagandha Help Page
 ### Credits and Info
 * Ashwagandha Creator: Spresney
 * Ashwagandha release date: 
